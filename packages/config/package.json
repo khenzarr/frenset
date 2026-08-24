@@ -1,0 +1,21 @@
+{
+  "name": "@frenset/config",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node --experimental-strip-types --test src/index.test.ts",
+    "format": "prettier --write src/index.ts src/index.test.ts package.json tsconfig.json"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.0"
+  }
+}

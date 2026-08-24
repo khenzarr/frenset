@@ -1,0 +1,14 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "outDir": "dist",
+    "rootDir": "src",
+    "composite": true
+  },
+  "references": [
+    { "path": "../../packages/config/tsconfig.json" },
+    { "path": "../../packages/identity/tsconfig.json" },
+    { "path": "../../packages/wallet/tsconfig.json" }
+  ],
+  "include": ["src/**/*.ts"]
+}
